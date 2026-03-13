@@ -13,7 +13,7 @@ Na primeira questão, foi pedido um fluxograma capaz de ler um nome entregue, da
 
 <img width="391" height="607" alt="Q2" src="https://github.com/user-attachments/assets/ac62b460-fb12-45fc-9f58-d453946bbf7a" />
 
-Na segunda questão, foi pedido um fluxograma capaz de ler dois numeros entregues pelo usuário, somando estes números e entregando o resultado final.
+Na segunda questão, foi pedido um fluxograma capaz de ler dois números entregues pelo usuário, somando estes números e entregando o resultado final.
 
 ## Questão 3 - Leitor de Idade 
 
