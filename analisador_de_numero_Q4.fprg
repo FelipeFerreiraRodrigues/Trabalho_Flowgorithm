@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="analisador_de_numero_Q4"/>
+        <attribute name="authors" value="1DEVSESI46A"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-11 04:58:43 "/>
+        <attribute name="created" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjE0OzIwMjYtMDMtMTE7IjA0OjU0OjQ4ICI7MjgxNw=="/>
+        <attribute name="edited" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjE0OzIwMjYtMDMtMTE7IjA0OjU4OjQzICI7MTsyOTI0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="X" type="Real" array="False" size=""/>
+            <output expression="&quot;Ol&#225;! Nos diga um n&#250;mero, qualquer um!&quot;" newline="True"/>
+            <input variable="X"/>
+            <if expression="X &gt; 0">
+                <then>
+                    <output expression="&quot;Seu n&#250;mero &#233; positivo!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="X = 0">
+                        <then>
+                            <output expression="&quot;Seu n&#250;mero &#233; zero!&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Seu n&#250;mero &#233; negativo!&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

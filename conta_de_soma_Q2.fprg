@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="conta_de_soma"/>
+        <attribute name="authors" value="1DEVSESI46A"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-13 08:00:39 "/>
+        <attribute name="created" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjE0OzIwMjYtMDMtMTE7IjA0OjMwOjA4ICI7MjgwNw=="/>
+        <attribute name="edited" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjE0OzIwMjYtMDMtMTM7IjA4OjAwOjM5ICI7MjsyOTIz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="X" type="Real" array="False" size=""/>
+            <declare name="Y" type="Real" array="False" size=""/>
+            <output expression="&quot;Vamos fazer uma conta de X + Y! Qual o valor que almeja em X?&quot;" newline="True"/>
+            <input variable="X"/>
+            <output expression="&quot;&#211;timo! Quanto ao valor de Y?&quot;" newline="True"/>
+            <input variable="Y"/>
+            <output expression="&quot;Perfeito, este &#233; o resultado: &quot; &amp; X+Y" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="media_do_aluno_Q5"/>
+        <attribute name="authors" value="1DEVSESI46A"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-13 08:06:26 "/>
+        <attribute name="created" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjE0OzIwMjYtMDMtMTE7IjA1OjAwOjQ0ICI7MjgwNQ=="/>
+        <attribute name="edited" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjE0OzIwMjYtMDMtMTM7IjA4OjA2OjI2ICI7MjsyOTI1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="X" type="Real" array="False" size=""/>
+            <declare name="Y" type="Real" array="False" size=""/>
+            <output expression="&quot;Ol&#225;! Nos diga sua primeira nota!&quot;" newline="True"/>
+            <input variable="X"/>
+            <output expression="&quot;Ok! Sua segunda nota?&quot;" newline="True"/>
+            <input variable="Y"/>
+            <output expression="&quot;Perfeito! Sua m&#233;dia &#233; de: &quot; &amp; (X+Y)/2" newline="True"/>
+            <if expression="(X+Y)/2 &gt;= 7">
+                <then>
+                    <if expression="(X+Y)/2 = 7">
+                        <then>
+                            <output expression="&quot;Parab&#233;ns! Voc&#234; esta na m&#233;dia!&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Parab&#233;ns, voc&#234; esta acima da m&#233;dia!&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Sinto muito, voc&#234; esta abaixo da m&#233;dia!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
